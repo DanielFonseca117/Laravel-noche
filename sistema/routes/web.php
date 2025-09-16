@@ -18,3 +18,11 @@ Route::get('/foreach', function () {
     $frutas=["manzana", "melon", "kiwi", "uvas"];
     return view('estructuras.foreach', compact('frutas'));
 });
+
+Route::get('/categoria', function () {
+    return view('categoria');
+});
+
+Route::get('/contacto', function () {
+    return view('contacto');
+});
